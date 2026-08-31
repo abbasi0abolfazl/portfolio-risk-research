@@ -1,0 +1,65 @@
+{
+  "status": "completed",
+  "verification_status": "unverified",
+  "input": "22_Experiments/data/french_10_industries_2016_2025_indexes.csv",
+  "input_sha256": "7fff8444559d8d66f4bf809d41b3c2c66e83e0b59f34e40311c7bef122002ba2",
+  "config": {
+    "window": 504,
+    "rebalance_period": 21,
+    "transaction_cost_bps": 25,
+    "annualization": 252,
+    "expected_shortfall_alpha": 0.95,
+    "risk_aversion": 10.0,
+    "methods": [
+      "mvo",
+      "hrp",
+      "risk_parity"
+    ]
+  },
+  "config_sha256": "5fe60485339174d5f0a3d963bd500ad37fe5324559fc2cd2e7b353faa83448d9",
+  "runner_sha256": "20c018df8a72d75fd3b490f1b016ccb2071530d302e2fc313ef375d542ea9542",
+  "assets": [
+    "NoDur",
+    "Durbl",
+    "Manuf",
+    "Enrgy",
+    "HiTec",
+    "Telcm",
+    "Shops",
+    "Hlth",
+    "Utils",
+    "Other"
+  ],
+  "date_start": "2016-01-05",
+  "date_end": "2025-12-31",
+  "results": {
+    "mvo": {
+      "observations": 2009,
+      "annualized_return": 0.1040252195525555,
+      "annualized_volatility": 0.19328605736473314,
+      "sharpe_zero_rf": 0.5381930852687354,
+      "expected_shortfall": -0.029412843339043194,
+      "maximum_drawdown": -0.33005330600013005,
+      "average_turnover": 0.3541255875959289
+    },
+    "hrp": {
+      "observations": 2009,
+      "annualized_return": 0.09118090116651278,
+      "annualized_volatility": 0.1718055342052761,
+      "sharpe_zero_rf": 0.5307215602121892,
+      "expected_shortfall": -0.026289803900134703,
+      "maximum_drawdown": -0.3416022576562745,
+      "average_turnover": 0.0550975538040561
+    },
+    "risk_parity": {
+      "observations": 2009,
+      "annualized_return": 0.111425986381956,
+      "annualized_volatility": 0.1799708146061794,
+      "sharpe_zero_rf": 0.6191336446733521,
+      "expected_shortfall": -0.02750348926869739,
+      "maximum_drawdown": -0.3605182926610272,
+      "average_turnover": 0.022785186702676593
+    }
+  },
+  "note": "Synthetic or user-supplied data results require independent review; this runner does not establish investment performance."
+}

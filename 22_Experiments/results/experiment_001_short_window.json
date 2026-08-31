@@ -1,0 +1,65 @@
+{
+  "status": "completed",
+  "verification_status": "unverified",
+  "input": "22_Experiments/data/french_10_industries_2016_2025_indexes.csv",
+  "input_sha256": "7fff8444559d8d66f4bf809d41b3c2c66e83e0b59f34e40311c7bef122002ba2",
+  "config": {
+    "window": 126,
+    "rebalance_period": 21,
+    "transaction_cost_bps": 10,
+    "annualization": 252,
+    "expected_shortfall_alpha": 0.95,
+    "risk_aversion": 10.0,
+    "methods": [
+      "mvo",
+      "hrp",
+      "risk_parity"
+    ]
+  },
+  "config_sha256": "253a41b8159bf1172b997c0c9aa2654f9e852863cd6036e5be3f841fe87a36a2",
+  "runner_sha256": "20c018df8a72d75fd3b490f1b016ccb2071530d302e2fc313ef375d542ea9542",
+  "assets": [
+    "NoDur",
+    "Durbl",
+    "Manuf",
+    "Enrgy",
+    "HiTec",
+    "Telcm",
+    "Shops",
+    "Hlth",
+    "Utils",
+    "Other"
+  ],
+  "date_start": "2016-01-05",
+  "date_end": "2025-12-31",
+  "results": {
+    "mvo": {
+      "observations": 2387,
+      "annualized_return": 0.1300961479935019,
+      "annualized_volatility": 0.17289583039588294,
+      "sharpe_zero_rf": 0.7524539353876737,
+      "expected_shortfall": -0.02598090023714431,
+      "maximum_drawdown": -0.3334241118412439,
+      "average_turnover": 0.6408229703195204
+    },
+    "hrp": {
+      "observations": 2387,
+      "annualized_return": 0.09889043293577182,
+      "annualized_volatility": 0.15721171690479022,
+      "sharpe_zero_rf": 0.6290271163164088,
+      "expected_shortfall": -0.024064716929103114,
+      "maximum_drawdown": -0.3324875989763246,
+      "average_turnover": 0.13074349976056363
+    },
+    "risk_parity": {
+      "observations": 2387,
+      "annualized_return": 0.11935622022688785,
+      "annualized_volatility": 0.16573219196806405,
+      "sharpe_zero_rf": 0.7201752345729389,
+      "expected_shortfall": -0.025315158466214134,
+      "maximum_drawdown": -0.3530066946898278,
+      "average_turnover": 0.049936421826016035
+    }
+  },
+  "note": "Synthetic or user-supplied data results require independent review; this runner does not establish investment performance."
+}

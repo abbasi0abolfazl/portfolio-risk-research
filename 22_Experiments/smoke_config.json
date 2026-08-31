@@ -1,0 +1,9 @@
+{
+  "window": 10,
+  "rebalance_period": 5,
+  "transaction_cost_bps": 10,
+  "annualization": 252,
+  "expected_shortfall_alpha": 0.95,
+  "risk_aversion": 10.0,
+  "methods": ["mvo", "hrp", "risk_parity"]
+}

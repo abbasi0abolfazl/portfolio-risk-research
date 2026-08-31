@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+
+# Python bytecode and local caches
+__pycache__/
+*.py[cod]
+
+# Local Obsidian session state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/.trash/

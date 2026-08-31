@@ -1,0 +1,66 @@
+{
+  "status": "completed",
+  "verification_status": "unverified",
+  "input": "22_Experiments/data/french_10_industries_2016_2025_indexes.csv",
+  "input_sha256": "7fff8444559d8d66f4bf809d41b3c2c66e83e0b59f34e40311c7bef122002ba2",
+  "config": {
+    "window": 252,
+    "rebalance_period": 21,
+    "transaction_cost_bps": 10,
+    "impact_cost_bps": 25,
+    "annualization": 252,
+    "expected_shortfall_alpha": 0.95,
+    "risk_aversion": 10.0,
+    "methods": [
+      "mvo",
+      "hrp",
+      "risk_parity"
+    ]
+  },
+  "config_sha256": "a02dbbe658d3fe7dd4b1fa746e165350f389ea381018a457e8124576a2f4aeda",
+  "runner_sha256": "20c018df8a72d75fd3b490f1b016ccb2071530d302e2fc313ef375d542ea9542",
+  "assets": [
+    "NoDur",
+    "Durbl",
+    "Manuf",
+    "Enrgy",
+    "HiTec",
+    "Telcm",
+    "Shops",
+    "Hlth",
+    "Utils",
+    "Other"
+  ],
+  "date_start": "2016-01-05",
+  "date_end": "2025-12-31",
+  "results": {
+    "mvo": {
+      "observations": 2261,
+      "annualized_return": 0.13207716181482798,
+      "annualized_volatility": 0.1802130015323084,
+      "sharpe_zero_rf": 0.732894745061717,
+      "expected_shortfall": -0.027280945728959043,
+      "maximum_drawdown": -0.31757708613591684,
+      "average_turnover": 0.46175780715552545
+    },
+    "hrp": {
+      "observations": 2261,
+      "annualized_return": 0.10307854550150752,
+      "annualized_volatility": 0.16191107100410534,
+      "sharpe_zero_rf": 0.6366367961267696,
+      "expected_shortfall": -0.024727994618963495,
+      "maximum_drawdown": -0.34595872336187394,
+      "average_turnover": 0.0763885718393552
+    },
+    "risk_parity": {
+      "observations": 2261,
+      "annualized_return": 0.12055457063210584,
+      "annualized_volatility": 0.16934424542189305,
+      "sharpe_zero_rf": 0.7118905654677793,
+      "expected_shortfall": -0.02584622934008076,
+      "maximum_drawdown": -0.3555352323173381,
+      "average_turnover": 0.03108970350710853
+    }
+  },
+  "note": "Synthetic or user-supplied data results require independent review; this runner does not establish investment performance."
+}

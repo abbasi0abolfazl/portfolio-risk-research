@@ -1,0 +1,85 @@
+{
+  "status": "completed",
+  "verification_status": "unverified",
+  "input": "22_Experiments/data/french_30_industries_2016_2025_indexes.csv",
+  "input_sha256": "d86fdc467cd582dde5e297db356f1fa2e415e9d0ed0262c90b8148c60517c3da",
+  "config": {
+    "window": 252,
+    "rebalance_period": 21,
+    "transaction_cost_bps": 10,
+    "annualization": 252,
+    "expected_shortfall_alpha": 0.95,
+    "risk_aversion": 10.0,
+    "methods": [
+      "mvo",
+      "hrp",
+      "risk_parity"
+    ]
+  },
+  "config_sha256": "8156d5dc608589d45abe4e7e81e658df022ade898f153a1fe178ece0dae38c24",
+  "runner_sha256": "20c018df8a72d75fd3b490f1b016ccb2071530d302e2fc313ef375d542ea9542",
+  "assets": [
+    "Food",
+    "Beer",
+    "Smoke",
+    "Games",
+    "Books",
+    "Hshld",
+    "Clths",
+    "Hlth",
+    "Chems",
+    "Txtls",
+    "Cnstr",
+    "Steel",
+    "FabPr",
+    "ElcEq",
+    "Autos",
+    "Carry",
+    "Mines",
+    "Coal",
+    "Oil",
+    "Util",
+    "Telcm",
+    "Servs",
+    "BusEq",
+    "Paper",
+    "Trans",
+    "Whlsl",
+    "Rtail",
+    "Meals",
+    "Fin",
+    "Other"
+  ],
+  "date_start": "2016-01-05",
+  "date_end": "2025-12-31",
+  "results": {
+    "mvo": {
+      "observations": 2261,
+      "annualized_return": 0.13846576818124934,
+      "annualized_volatility": 0.18822174793781604,
+      "sharpe_zero_rf": 0.7356523340065629,
+      "expected_shortfall": -0.028494696257160262,
+      "maximum_drawdown": -0.3767959369041216,
+      "average_turnover": 0.4913617950097167
+    },
+    "hrp": {
+      "observations": 2261,
+      "annualized_return": 0.10782921326982486,
+      "annualized_volatility": 0.16766207694862442,
+      "sharpe_zero_rf": 0.6431341853343869,
+      "expected_shortfall": -0.025327772356137146,
+      "maximum_drawdown": -0.35594282435615665,
+      "average_turnover": 0.1027469868513758
+    },
+    "risk_parity": {
+      "observations": 2261,
+      "annualized_return": 0.11555965654114364,
+      "annualized_volatility": 0.17708950239831955,
+      "sharpe_zero_rf": 0.6525494452021241,
+      "expected_shortfall": -0.02666079425798126,
+      "maximum_drawdown": -0.36950017138618707,
+      "average_turnover": 0.036559637444833336
+    }
+  },
+  "note": "Synthetic or user-supplied data results require independent review; this runner does not establish investment performance."
+}
