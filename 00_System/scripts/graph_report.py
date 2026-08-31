@@ -8,9 +8,9 @@ import re
 from collections import Counter
 from pathlib import Path
 
-EXCLUDED = {".git", ".obsidian", "work", "outputs"}
-NON_NOTES = {"README.md", "Research-State.md", "Research-Agent.md", "Research Backlog.md", "Knowledge Gaps.md", "Source Ledger.md", "Concept.md", "Commercial-Idea.md"}
-VIRTUAL_TITLES = {"Research State", "Research-Agent", "Research Backlog", "Knowledge Gaps", "Source Ledger"}
+EXCLUDED = {".git", ".obsidian", "work", "outputs", ".agents", ".agent", ".gemini"}
+NON_NOTES = {"README.md", "Research-State.md", "Research-Agent.md", "Research Backlog.md", "Knowledge Gaps.md", "Source Ledger.md", "Concept.md", "Commercial-Idea.md", "AGENTS.md", "GEMINI.md"}
+VIRTUAL_TITLES = {"Research State", "Research-Agent", "Research Backlog", "Knowledge Gaps", "Source Ledger", "AGENTS", "GEMINI"}
 LINK = re.compile(r"\[\[([^]|#]+)(?:#[^]|]+)?(?:\|[^]]+)?\]\]")
 
 

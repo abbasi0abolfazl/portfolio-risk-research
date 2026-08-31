@@ -14,7 +14,9 @@ related: [[Quantitative Finance MOC]], [[Model Risk]], [[AI Investment Copilot]]
 
 # Machine Learning MOC
 
-[[Supervised Learning]] · [[Deep Learning]] · [[Reinforcement Learning]] · [[Graph Neural Networks]] · [[Transformers]] · [[Causal Inference]] · [[Uncertainty-Aware Models]]
+[[Supervised Learning]] · [[Deep Learning]] · [[Reinforcement Learning]] · [[Graph Neural Networks]] · [[Transformers]] · [[Causal Inference]] · [[Uncertainty-Aware Models]] · [[Generative AI in Quantitative Research]]
+
+Key Platforms & Researchers: [[Qlib]] · [[Marcos Lopez de Prado]] · [[Alternative Data in Asset Management]]
 
 Evaluation bridge: [[Backtesting]], [[Walk-Forward Validation]], [[Model Risk]], [[Estimation Risk]].
 

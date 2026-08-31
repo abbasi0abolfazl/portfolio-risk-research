@@ -8,8 +8,8 @@ import re
 from collections import Counter
 from pathlib import Path
 
-EXCLUDED = {".git", ".obsidian", "work", "outputs"}
-NON_NOTES = {"README.md", "Research-State.md", "Research-Agent.md", "Research Backlog.md", "Knowledge Gaps.md", "Source Ledger.md", "Concept.md", "Commercial-Idea.md"}
+EXCLUDED = {".git", ".obsidian", "work", "outputs", ".agents", ".agent", ".gemini"}
+NON_NOTES = {"README.md", "Research-State.md", "Research-Agent.md", "Research Backlog.md", "Knowledge Gaps.md", "Source Ledger.md", "Concept.md", "Commercial-Idea.md", "AGENTS.md", "GEMINI.md"}
 SRC = re.compile(r"SRC-\d+")
 LEDGER_ROW = re.compile(r"^\|\s*(SRC-\d+)\s*\|", re.MULTILINE)
 

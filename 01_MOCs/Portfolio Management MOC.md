@@ -17,7 +17,7 @@ related: [[Risk Management MOC]], [[Asset Allocation]], [[Portfolio Optimization
 
 ## Navigation
 
-- Foundations: [[Modern Portfolio Theory]], [[Expected Utility Theory]], [[Asset Pricing MOC]]
+- Foundations: [[Modern Portfolio Theory]], [[Expected Utility Theory]], [[Asset Pricing MOC]], [[Active Portfolio Management - Grinold Kahn]]
 - Decisions: [[Investment Objectives]], [[Asset Allocation]], [[Portfolio Constraints]], [[Portfolio Rebalancing]], [[Tax-Aware Portfolio Management]], [[Manager Selection]]
 - Institutional governance: [[Sovereign Wealth Funds]], [[Investment Objectives]], [[Portfolio Monitoring]], [[Portfolio Performance]]
 - Advisory automation: [[Robo-Advisory]]

@@ -5,7 +5,7 @@ maturity: developing
 importance: high
 confidence: high
 created: 2026-08-23
-updated: 2026-08-23
+updated: 2026-08-31
 aliases: [Graph Health]
 tags: [system, graph]
 sources: []
@@ -17,8 +17,8 @@ verification_status: verified
 
 آخرین snapshot با اجرای `python3 00_System/scripts/graph_report.py . --format markdown`:
 
-- Notes: 322
-- Edges: 2073
+- Notes: 355
+- Edges: 2444
 - Unique unresolved targets: 0
 - Unresolved references: 0
 - Orphan notes: 0

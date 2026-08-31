@@ -19,6 +19,11 @@ verification_status: verified
 
 [[Options]] · [[Futures]] · [[Forwards]] · [[Swaps]] · [[CDS]] · [[Delta Hedging]] · [[Duration Hedging]] · [[Tail Hedging]] · [[Counterparty Risk]] · [[CVA]]
 
+## Key Literature & Models
+
+- Books: [[Options Futures and Other Derivatives - Hull]]
+- Foundational Papers: [[Black Scholes 1973 - Pricing of Options]]
+
 ## Risk chain
 
 `Underlying exposure → hedge instrument → sensitivities/basis → margin/collateral → counterparty/liquidity → residual risk`.

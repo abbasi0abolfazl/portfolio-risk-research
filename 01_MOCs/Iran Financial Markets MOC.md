@@ -26,6 +26,6 @@ verification_status: unverified
 - Market technology/data: [[TSETMC]]
 - Issuer disclosures: [[Codal]]
 - Exchange/product venue: [[Iran Fara Bourse]]
-- Related asset domains: [[Iran Equities]], [[Iran Fixed Income]], [[Iran Commodity Markets]], [[Iran Gold Markets]], [[Iran Funds]], [[Iran Derivatives]], [[Iran FX-Related Markets]], [[Fixed Income]], [[Gold]], [[Commodities]]
+- Related asset domains: [[Iran Equities]], [[Iran Fixed Income]], [[Iran Commodity Markets]], [[Iran Gold Markets]], [[Iran Funds]], [[Iran Derivatives]], [[Iran FX-Related Markets]], [[Iran Islamic Treasury Bills]], [[Iran GAM Certificates]], [[Iran Gold Funds]], [[Fixed Income]], [[Gold]], [[Commodities]]
 
 این map فقط نقطه شروع است. دسترسی مستقیم به چند دامنه در زمان این چرخه timeout شد؛ هیچ local gap یا commercial superiority از این فهرست استنتاج نمی‌شود.

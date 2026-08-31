@@ -16,13 +16,13 @@ verification_status: unverified
 
 # Papers MOC
 
-## Foundations
+## Foundations & Derivatives
 
-[[Modern Portfolio Theory]] · [[Fama French 1993 - Common Risk Factors]] · [[Black Litterman 1992 - Global Portfolio Optimization]] · [[Merton 1969 - Lifetime Portfolio Selection]]
+[[Fama French 1993 - Common Risk Factors]] · [[Black Scholes 1973 - Pricing of Options]] · [[Black Litterman 1992 - Global Portfolio Optimization]] · [[Merton 1969 - Lifetime Portfolio Selection]]
 
-## Empirical and debate
+## Allocation, Machine Learning & Empirical
 
-[[Jegadeesh Titman 1993 - Momentum]] · [[EMH vs Behavioral Finance]] · [[MVO vs Risk Parity]]
+[[Lopez de Prado 2016 - Building Diversified Portfolios HRP]] · [[Meucci 2008 - Fully Flexible Views Entropy Pooling]] · [[Jegadeesh Titman 1993 - Momentum]] · [[Forbes Rigobon 2002 - Contagion and Interdependence]] · [[Kendall Gal 2017 - Bayesian Deep Learning Uncertainty]] · [[EMH vs Behavioral Finance]] · [[MVO vs Risk Parity]]
 
 هر paper note باید research question، method، data، main finding، limitations، connections و commercial relevance را به اندازه شواهد موجود ثبت کند.
 

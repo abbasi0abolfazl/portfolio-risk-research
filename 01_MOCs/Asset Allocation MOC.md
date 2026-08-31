@@ -19,7 +19,8 @@ related: [[Portfolio Management MOC]], [[Portfolio Optimization]], [[Risk Parity
 
 - Strategic: [[Strategic Asset Allocation]]
 - Tactical: [[Tactical Asset Allocation]], [[Dynamic Asset Allocation]]
-- Risk-based: [[Risk Parity]], [[Minimum Variance]], [[Maximum Diversification]]
+- Risk-based: [[Risk Parity]], [[Minimum Variance]], [[Maximum Diversification]], [[HRP]]
 - Goal/liability: [[Goal-Based Investing]], [[Liability-Driven Investing]]
 - Multi-asset: [[Multi-Asset Portfolios]]
+- Advanced Literature: [[Risk and Asset Allocation - Meucci]] · [[Lopez de Prado 2016 - Building Diversified Portfolios HRP]] · [[Meucci 2008 - Fully Flexible Views Entropy Pooling]]
 - Inputs: [[Expected Return]], [[Covariance Matrix]], [[Estimation Risk]], [[Regime Switching]]

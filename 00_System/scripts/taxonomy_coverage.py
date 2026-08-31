@@ -5,8 +5,8 @@ import json, re, sys
 from collections import defaultdict
 from pathlib import Path
 
-EXCLUDED = {".git", ".obsidian", "work", "outputs"}
-SYSTEM = {"README.md", "Research-State.md", "Research-Agent.md", "Research Backlog.md", "Knowledge Gaps.md", "Source Ledger.md", "Concept.md", "Commercial-Idea.md"}
+EXCLUDED = {".git", ".obsidian", "work", "outputs", ".agents", ".agent", ".gemini"}
+SYSTEM = {"README.md", "Research-State.md", "Research-Agent.md", "Research Backlog.md", "Knowledge Gaps.md", "Source Ledger.md", "Concept.md", "Commercial-Idea.md", "AGENTS.md", "GEMINI.md"}
 ALIAS = re.compile(r"aliases:\s*\[([^]]*)\]")
 REQUIRED = {
  "portfolio": ["Investment Objectives", "Portfolio Optimization", "Portfolio Rebalancing", "Portfolio Monitoring", "Portfolio Constraints", "Tax-Aware Portfolio Management"],

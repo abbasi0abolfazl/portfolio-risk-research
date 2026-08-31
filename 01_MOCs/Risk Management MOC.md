@@ -25,5 +25,8 @@ related: [[Portfolio Management MOC]], [[Risk Models MOC]], [[Stress Testing]]
 - Monitoring/metrics: [[Portfolio Monitoring]], [[Volatility]], [[Drawdown]], [[Value at Risk]], [[Extreme Value Theory]]
 - Systemic/operations: [[Systemic Risk]], [[Contagion]], [[Operational Risk]]
 - Cross-cutting: [[Climate Risk]], [[ESG Risk]], [[Legal Risk]], [[Technology Risk]], [[Geopolitical Risk]], [[Political Risk]], [[Regulatory Risk]]
+- Regulatory & Standards: [[BCBS 239 - Risk Data Aggregation and Reporting]], [[IMF Global Financial Stability Report]], [[BIS - Principles for the Management of Credit Risk]]
+- Case Studies: [[LTCM Collapse 1998]], [[2008 Global Financial Crisis]], [[Archegos Capital Collapse 2021]], [[UK LDI Crisis 2022]], [[2010 Flash Crash]]
+- Theorists & Trends: [[Nassim Nicholas Taleb]], [[DeFi and Automated Market Makers Risk]]
 
 `Risk → Measurement → Scenario → Limit → Mitigation → Monitoring`
