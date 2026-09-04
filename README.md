@@ -164,3 +164,8 @@ python3 00_System/scripts/audit_suite.py . --commercial
 ```
 
 حالت تجاری تا ثبت dataset مناسب باید fail شود؛ این یک stop condition است، نه موفقیت پژوهشی.
+
+
+## خلاصه طرح (Option Brief)
+
+برای مشاهده خلاصه ساختاریافته ایده، مسئله، فرصت و مدل کسب‌وکار این پروژه، به فایل [Option Brief Format.md](Option%20Brief%20Format.md) مراجعه کنید.
